@@ -1,0 +1,15 @@
+JSP000098.erdos_81_upper : ∃ C,
+  ∀ (n : ℕ) (G : SimpleGraph (Fin n)),
+    JSP000098.IsChordal G → ∃ P, JSP000098.IsCliqueEdgePartition G P ∧ ↑P.card ≤ ↑n ^ 2 / 6 + C * ↑n
+JSP000098.erdos_81_lower : ∀ (n : ℕ),
+  ∃ G,
+    JSP000098.IsChordal G ∧
+      ∀ (P : Finset (Finset (Fin n))),
+        JSP000098.IsCliqueEdgePartition G P → ↑(JSP000098.extremalCp n) ≤ ↑P.card ∧ ↑n ^ 2 / 6 - 1 / 3 ≤ ↑P.card
+JSP000098.erdos_81_eventual_exact : ∃ N,
+  ∀ n ≥ N,
+    (∀ (G : SimpleGraph (Fin n)), JSP000098.IsChordal G → JSP000098.cp G ≤ JSP000098.extremalCp n) ∧
+      ∃ G, JSP000098.IsChordal G ∧ JSP000098.cp G = JSP000098.extremalCp n
+'JSP000098.erdos_81_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000098.erdos_81_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000098.erdos_81_eventual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

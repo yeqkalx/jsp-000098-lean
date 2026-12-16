@@ -1,0 +1,72 @@
+JSP000098.erdos_81_eventual_exact : @Exists.{1} Nat fun (N : Nat) =>
+  ∀ (n : Nat),
+    @GE.ge.{0} Nat instLENat n N →
+      And
+        (∀ (G : SimpleGraph.{0} (Fin n)),
+          @JSP000098.IsChordal.{0} (Fin n) G →
+            @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+        (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+          And (@JSP000098.IsChordal.{0} (Fin n) G) (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))
+theorem JSP000098.erdos_81_eventual_exact : @Exists.{1} Nat fun (N : Nat) =>
+  ∀ (n : Nat),
+    @GE.ge.{0} Nat instLENat n N →
+      And
+        (∀ (G : SimpleGraph.{0} (Fin n)),
+          @JSP000098.IsChordal.{0} (Fin n) G →
+            @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+        (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+          And (@JSP000098.IsChordal.{0} (Fin n) G)
+            (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))) :=
+@Exists.casesOn.{1} Nat
+  (fun (N : Nat) =>
+    ∀ (n : Nat),
+      @GE.ge.{0} Nat instLENat n N →
+        ∀ (G : SimpleGraph.{0} (Fin n)),
+          @JSP000098.IsChordal.{0} (Fin n) G →
+            @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+  (fun
+      (x :
+        @Exists.{1} Nat fun (N : Nat) =>
+          ∀ (n : Nat),
+            @GE.ge.{0} Nat instLENat n N →
+              ∀ (G : SimpleGraph.{0} (Fin n)),
+                @JSP000098.IsChordal.{0} (Fin n) G →
+                  @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)) =>
+    @Exists.{1} Nat fun (N : Nat) =>
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.IsChordal.{0} (Fin n) G →
+                @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.IsChordal.{0} (Fin n) G)
+                (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))))
+  JSP000098.erdos_81_eventual_upper
+  fun (N : Nat)
+    (hN :
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          ∀ (G : SimpleGraph.{0} (Fin n)),
+            @JSP000098.IsChordal.{0} (Fin n) G →
+              @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)) =>
+  @Exists.intro.{1} Nat
+    (fun (N : Nat) =>
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.IsChordal.{0} (Fin n) G →
+                @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.IsChordal.{0} (Fin n) G)
+                (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))))
+    N fun (n : Nat) (hn : @GE.ge.{0} Nat instLENat n N) =>
+    @And.intro
+      (∀ (G : SimpleGraph.{0} (Fin n)),
+        @JSP000098.IsChordal.{0} (Fin n) G →
+          @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+      (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+        And (@JSP000098.IsChordal.{0} (Fin n) G) (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))
+      (hN n hn) (JSP000098.exists_chordal_cp_eq_extremalCp n)
+'JSP000098.erdos_81_eventual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

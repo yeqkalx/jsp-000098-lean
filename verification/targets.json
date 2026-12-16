@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+    "repository": "https://github.com/yeqkalx/jsp-000098-lean",
+    "commit": "95c2c8767bd04938adb3dbd8855e9e76aa8760e6",
+    "toolchain": "leanprover/lean4:v4.37.0"
+  },
+  "problems": [
+    {
+      "id": "JSP-000098",
+      "source": "https://www.erdosproblems.com/81 (Erdos, Ordman, Zalcstein 1993, CPC 2:409-415; Erdos 1995)",
+      "requirements": [
+        {
+          "id": "upper_asymptotic",
+          "description": "Every chordal graph G on n vertices (for all n : Nat, including n = 0, 1, 2, 3, edgeless and disconnected graphs) admits a clique edge-partition of size at most n^2 / 6 + C * n for an absolute constant C : Real.",
+          "targets": [
+            "erdos_81_upper",
+            "bridge_upper"
+          ],
+          "coverage": "full",
+          "evidence": "Direct unconditional proof of JSP000098.erdos_81_upper in JSP000098/Main.lean bridged via independent IntendedChordal (cycleGraph embedding) and IntendedCliqueEdgePartition (unique vertex-pair clique cover) in JSP000098/AuditBridge.lean."
+        },
+        {
+          "id": "lower_sharpness",
+          "description": "Matching asymptotic lower bound confirming the leading constant 1/6 is sharp for all n : Nat via complete split graphs attaining floor(n(n+1)/6) >= n^2/6 - 1/3.",
+          "targets": [
+            "erdos_81_lower",
+            "bridge_lower"
+          ],
+          "coverage": "full",
+          "evidence": "Direct unconditional proof of JSP000098.erdos_81_lower in JSP000098/LowerBound.lean bridged in JSP000098/AuditBridge.lean."
+        },
+        {
+          "id": "eventual_exact",
+          "description": "Eventual exact extremal result: for all sufficiently large n, max { cp(G) : |V(G)| = n, G chordal } = floor(n(n+1)/6), with both upper bound and attainment.",
+          "targets": [
+            "erdos_81_eventual_exact",
+            "bridge_eventual_exact"
+          ],
+          "coverage": "full",
+          "evidence": "Direct unconditional proof of JSP000098.erdos_81_eventual_exact in JSP000098/Main.lean bridged in JSP000098/AuditBridge.lean."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_81_upper",
+      "problem": "JSP-000098",
+      "role": "theorem",
+      "module": "JSP000098.Main",
+      "source": "JSP000098/Main.lean",
+      "declaration": "JSP000098.erdos_81_upper"
+    },
+    {
+      "id": "erdos_81_lower",
+      "problem": "JSP-000098",
+      "role": "theorem",
+      "module": "JSP000098.LowerBound",
+      "source": "JSP000098/LowerBound.lean",
+      "declaration": "JSP000098.erdos_81_lower"
+    },
+    {
+      "id": "erdos_81_eventual_exact",
+      "problem": "JSP-000098",
+      "role": "theorem",
+      "module": "JSP000098.Main",
+      "source": "JSP000098/Main.lean",
+      "declaration": "JSP000098.erdos_81_eventual_exact"
+    },
+    {
+      "id": "bridge_upper",
+      "problem": "JSP-000098",
+      "role": "bridge",
+      "module": "JSP000098.AuditBridge",
+      "source": "JSP000098/AuditBridge.lean",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_upper"
+    },
+    {
+      "id": "bridge_lower",
+      "problem": "JSP-000098",
+      "role": "bridge",
+      "module": "JSP000098.AuditBridge",
+      "source": "JSP000098/AuditBridge.lean",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_lower"
+    },
+    {
+      "id": "bridge_eventual_exact",
+      "problem": "JSP-000098",
+      "role": "bridge",
+      "module": "JSP000098.AuditBridge",
+      "source": "JSP000098/AuditBridge.lean",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_eventual_exact"
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+JSP000098.AuditBridge.intended_erdos_81_eventual_exact : @Exists.{1} Nat fun (N : Nat) =>
+  ∀ (n : Nat),
+    @GE.ge.{0} Nat instLENat n N →
+      And
+        (∀ (G : SimpleGraph.{0} (Fin n)),
+          @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+            @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+              And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+        (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+          And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+            (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+              @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                @LE.le.{0} Nat instLENat
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                  (@Finset.card.{0} (Finset.{0} (Fin n)) P)))
+theorem JSP000098.AuditBridge.intended_erdos_81_eventual_exact : @Exists.{1} Nat fun (N : Nat) =>
+  ∀ (n : Nat),
+    @GE.ge.{0} Nat instLENat n N →
+      And
+        (∀ (G : SimpleGraph.{0} (Fin n)),
+          @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+            @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+              And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+        (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+          And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+            (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+              @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                @LE.le.{0} Nat instLENat
+                  (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                    (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                  (@Finset.card.{0} (Finset.{0} (Fin n)) P))) :=
+@Exists.casesOn.{1} Nat
+  (fun (N : Nat) =>
+    ∀ (n : Nat),
+      @GE.ge.{0} Nat instLENat n N →
+        And
+          (∀ (G : SimpleGraph.{0} (Fin n)),
+            @JSP000098.IsChordal.{0} (Fin n) G →
+              @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+          (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+            And (@JSP000098.IsChordal.{0} (Fin n) G)
+              (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))))
+  (fun
+      (x :
+        @Exists.{1} Nat fun (N : Nat) =>
+          ∀ (n : Nat),
+            @GE.ge.{0} Nat instLENat n N →
+              And
+                (∀ (G : SimpleGraph.{0} (Fin n)),
+                  @JSP000098.IsChordal.{0} (Fin n) G →
+                    @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+                (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+                  And (@JSP000098.IsChordal.{0} (Fin n) G)
+                    (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))) =>
+    @Exists.{1} Nat fun (N : Nat) =>
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+                @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                  And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                    (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                  @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                    @LE.le.{0} Nat instLENat
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                      (@Finset.card.{0} (Finset.{0} (Fin n)) P))))
+  JSP000098.erdos_81_eventual_exact
+  fun (N : Nat)
+    (hN :
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.IsChordal.{0} (Fin n) G →
+                @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.IsChordal.{0} (Fin n) G)
+                (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))) =>
+  @Exists.intro.{1} Nat
+    (fun (N : Nat) =>
+      ∀ (n : Nat),
+        @GE.ge.{0} Nat instLENat n N →
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+                @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                  And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                    (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                  @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                    @LE.le.{0} Nat instLENat
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                      (@Finset.card.{0} (Finset.{0} (Fin n)) P))))
+    N fun (n : Nat) (hn : @GE.ge.{0} Nat instLENat n N) =>
+    @And.casesOn.{0}
+      (∀ (G : SimpleGraph.{0} (Fin n)),
+        @JSP000098.IsChordal.{0} (Fin n) G →
+          @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+      (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+        And (@JSP000098.IsChordal.{0} (Fin n) G) (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))
+      (fun
+          (x :
+            And
+              (∀ (G : SimpleGraph.{0} (Fin n)),
+                @JSP000098.IsChordal.{0} (Fin n) G →
+                  @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+              (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+                And (@JSP000098.IsChordal.{0} (Fin n) G)
+                  (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))) =>
+        And
+          (∀ (G : SimpleGraph.{0} (Fin n)),
+            @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+              @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                  (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                    (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+          (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+            And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+              (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                  @LE.le.{0} Nat instLENat
+                    (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                      (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                    (@Finset.card.{0} (Finset.{0} (Fin n)) P))))
+      (hN n hn)
+      fun
+        (hup :
+          ∀ (G : SimpleGraph.{0} (Fin n)),
+            @JSP000098.IsChordal.{0} (Fin n) G →
+              @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))
+        (right :
+          @Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+            And (@JSP000098.IsChordal.{0} (Fin n) G)
+              (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))) =>
+      @Exists.casesOn.{1} (SimpleGraph.{0} (Fin n))
+        (fun (G : SimpleGraph.{0} (Fin n)) =>
+          And (@JSP000098.IsChordal.{0} (Fin n) G) (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n)))
+        (fun
+            (x :
+              @Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+                And (@JSP000098.IsChordal.{0} (Fin n) G)
+                  (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) (JSP000098.extremalCp n))) =>
+          And
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+                @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                  And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                    (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                  @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                    @LE.le.{0} Nat instLENat
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                      (@Finset.card.{0} (Finset.{0} (Fin n)) P))))
+        right
+        fun (G₀ : SimpleGraph.{0} (Fin n))
+          (h :
+            And (@JSP000098.IsChordal.{0} (Fin n) G₀)
+              (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G₀) (JSP000098.extremalCp n))) =>
+        @And.casesOn.{0} (@JSP000098.IsChordal.{0} (Fin n) G₀)
+          (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G₀) (JSP000098.extremalCp n))
+          (fun
+              (x :
+                And (@JSP000098.IsChordal.{0} (Fin n) G₀)
+                  (@Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G₀) (JSP000098.extremalCp n))) =>
+            And
+              (∀ (G : SimpleGraph.{0} (Fin n)),
+                @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+                  @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                    And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                      (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+              (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+                And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                  (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                    @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                      @LE.le.{0} Nat instLENat
+                        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                        (@Finset.card.{0} (Finset.{0} (Fin n)) P))))
+          h
+          fun (hG₀ : @JSP000098.IsChordal.{0} (Fin n) G₀)
+            (hcp₀ : @Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G₀) (JSP000098.extremalCp n)) =>
+          @And.intro
+            (∀ (G : SimpleGraph.{0} (Fin n)),
+              @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+                @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                  And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                    (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+            (@Exists.{1} (SimpleGraph.{0} (Fin n)) fun (G : SimpleGraph.{0} (Fin n)) =>
+              And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                  @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                    @LE.le.{0} Nat instLENat
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                      (@Finset.card.{0} (Finset.{0} (Fin n)) P)))
+            (fun (G : SimpleGraph.{0} (Fin n)) (hG : @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G) =>
+              @Exists.casesOn.{1} (Finset.{0} (Finset.{0} (Fin n)))
+                (fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                  And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                    (@Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G)))
+                (fun
+                    (x :
+                      @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                        And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                          (@Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G))) =>
+                  @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                    And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                      (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+                (@JSP000098.cp_spec.{0} (Fin n) (Fin.fintype n) G)
+                fun (P : Finset.{0} (Finset.{0} (Fin n)))
+                  (h :
+                    And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                      (@Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G))) =>
+                @And.casesOn.{0} (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                  (@Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G))
+                  (fun
+                      (x :
+                        And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                          (@Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G))) =>
+                    @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                      And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                        (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                          (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                            (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+                  h
+                  fun (hP : @JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                    (hcard : @Eq.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G)) =>
+                  @Exists.intro.{1} (Finset.{0} (Finset.{0} (Fin n)))
+                    (fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                      And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                        (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                          (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                            (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))
+                    P
+                    (@And.intro (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                      (@LE.le.{0} Nat instLENat (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))
+                      (@Iff.mpr (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+                        (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                        (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedCliqueEdgePartition_iff.{0}
+                          (Fin n) G P)
+                        hP)
+                      (@Eq.rec.{0, 1} Nat (@JSP000098.cp.{0} (Fin n) G)
+                        (fun (x : Nat) (h : @Eq.{1} Nat (@JSP000098.cp.{0} (Fin n) G) x) =>
+                          @LE.le.{0} Nat instLENat x
+                            (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                              (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                              (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))
+                        (hup G
+                          (@Iff.mp (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                            (@JSP000098.IsChordal.{0} (Fin n) G)
+                            (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedChordal_iff.{0} (Fin n) G)
+                            hG))
+                        (@Finset.card.{0} (Finset.{0} (Fin n)) P)
+                        (@Eq.symm.{1} Nat (@Finset.card.{0} (Finset.{0} (Fin n)) P) (@JSP000098.cp.{0} (Fin n) G)
+                          hcard))))
+            (@Exists.intro.{1} (SimpleGraph.{0} (Fin n))
+              (fun (G : SimpleGraph.{0} (Fin n)) =>
+                And (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G)
+                  (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                    @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P →
+                      @LE.le.{0} Nat instLENat
+                        (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                          (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                              (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                        (@Finset.card.{0} (Finset.{0} (Fin n)) P)))
+              G₀
+              (@And.intro (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G₀)
+                (∀ (P : Finset.{0} (Finset.{0} (Fin n))),
+                  @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G₀ P →
+                    @LE.le.{0} Nat instLENat
+                      (@HDiv.hDiv.{0, 0, 0} Nat Nat Nat (@instHDiv.{0} Nat Nat.instDiv)
+                        (@HMul.hMul.{0, 0, 0} Nat Nat Nat (@instHMul.{0} Nat instMulNat) n
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))
+                      (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@Iff.mpr (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G₀) (@JSP000098.IsChordal.{0} (Fin n) G₀)
+                  (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedChordal_iff.{0} (Fin n) G₀) hG₀)
+                fun (P : Finset.{0} (Finset.{0} (Fin n)))
+                  (hP : @JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G₀ P) =>
+                have hle :
+                  @LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G₀) (@Finset.card.{0} (Finset.{0} (Fin n)) P) :=
+                  @JSP000098.cp_le_card.{0} (Fin n) G₀ P
+                    (@Iff.mp (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G₀ P)
+                      (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G₀ P)
+                      (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedCliqueEdgePartition_iff.{0}
+                        (Fin n) G₀ P)
+                      hP);
+                @Eq.mp.{0}
+                  (@LE.le.{0} Nat instLENat (@JSP000098.cp.{0} (Fin n) G₀) (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                  (@LE.le.{0} Nat instLENat (JSP000098.extremalCp n) (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                  (@congrArg.{1, 1} Nat Prop (@JSP000098.cp.{0} (Fin n) G₀) (JSP000098.extremalCp n)
+                    (fun (_a : Nat) => @LE.le.{0} Nat instLENat _a (@Finset.card.{0} (Finset.{0} (Fin n)) P)) hcp₀)
+                  hle))
+'JSP000098.AuditBridge.intended_erdos_81_eventual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

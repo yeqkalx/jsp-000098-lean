@@ -1,0 +1,20 @@
+warning: JSP000098/ChordalBasic.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/ChordalBasic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Paths` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Walk.Chord` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Clique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.CycleGraph` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Paths` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Combinatorics.SimpleGraph.Walk.Chord` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JSP000098/Statement.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5019 jobs).
+real 252.06
+user 357.24
+sys 14.11

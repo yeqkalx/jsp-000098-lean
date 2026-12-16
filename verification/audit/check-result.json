@@ -1,0 +1,667 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "95c2c8767bd04938adb3dbd8855e9e76aa8760e6",
+    "git_status": "?? JSP000098/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.37.0",
+    "file_sha256": {
+      "JSP000098/AuditBridge.lean": "9f4c7a918c234c821f21d11d85c2336aeaff8521f420e3a75b658c4df7818add",
+      "JSP000098/LowerBound.lean": "8cfc13fb359acb5e78ee1ea624d04e37411e9ea02bd9e8fc9a7c681a61afe347",
+      "JSP000098/Main.lean": "005ed29e29655350a7640e85423e4acab63f9dbd74d43f9ac56ec4c77c75589d",
+      "lake-manifest.json": "414873597c583d0ac8868c929c97e05c9f0fba9520733445e287c6bdd995764c",
+      "lakefile.lean": null,
+      "lakefile.toml": "c6ae9067ddf34596a3c81338b944fc23ac431df2d9609e69037b61fa76b2562d",
+      "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "--version"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.077,
+      "log_sha256": "18b4aecf9c8f1f80c577f76e184ea88362d7f9adb3292b67a4b3aa38df957c8f"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.203,
+      "log_sha256": "b043800c1b8121294ee6ffe5ac2730b5037d396956a137fde4f0f0d28cff6bca"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.Main"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.392,
+      "log_sha256": "fb2fed480c5362819727883d857f36d9ddf61f2c92f4f611f7676ab12f8cbb99"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/Main.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 11.532,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0000.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.441,
+      "log_sha256": "1d1619bcef537f0185db36e20a22f2c5ba293a858eb4bea697b326fac8ab2a6f"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.LowerBound"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.883,
+      "log_sha256": "d46f316804565f61e2c3fa7e81c59be6a241ec264b6cd101ac9e7fe6c7d78c98"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/LowerBound.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 2.128,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0001.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.116,
+      "log_sha256": "8316e1ed68525a5106ddce54d1851fde1abdef7de8b4a78175274284c668702e"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.Main"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.114,
+      "log_sha256": "2c55a8dd645a447d55d89c52c6dccb62c9f3f0188a61c41f1a03bb7aa62742a0"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/Main.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.819,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0002.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.383,
+      "log_sha256": "411ae6a7eaa10a24da92eba3b858e91d704d51177142ec0c83f80fc05f1f2dda"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.AuditBridge"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.875,
+      "log_sha256": "4d7db222adc36e2db893c80a37bede2e8c2000126a132a1902ddd9ece4bbb4ce"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.223,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0003.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.227,
+      "log_sha256": "7f83215b8e2c7411318eb27e996c1c5528df5f553fa2ce331b7cfdeb9fb0f5ba"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.AuditBridge"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.89,
+      "log_sha256": "ea15fd89db888d02f3099d05326768295516b8c97b874066eefc8b96490bddc3"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.27,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0004.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.273,
+      "log_sha256": "492d36160b303a8a11e87b57010deb88b5525f7f16e25be0f76fe8b5f46ea585"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "build",
+        "+JSP000098.AuditBridge"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.894,
+      "log_sha256": "750144bbc73f6c9d66fdf9b08c9b335381293b3f2b125fbd6f9b069038a64551"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.274,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "$HOME/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0005.lean"
+      ],
+      "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+      "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 1.222,
+      "log_sha256": "ea32d339a7d6077953473ce905fe33eddf544bcd95c6102b8d6006b53371f32a"
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_81_upper",
+      "declaration": "JSP000098.erdos_81_upper",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0000.lean",
+      "audit_sha256": "417752f999bb5983af82c57f16fca0f2aca586a8e9281345969e3140b57d7f9a",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.Main"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.392,
+          "log_sha256": "fb2fed480c5362819727883d857f36d9ddf61f2c92f4f611f7676ab12f8cbb99"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/Main.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 11.532,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0000.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.441,
+          "log_sha256": "1d1619bcef537f0185db36e20a22f2c5ba293a858eb4bea697b326fac8ab2a6f"
+        }
+      ]
+    },
+    {
+      "id": "erdos_81_lower",
+      "declaration": "JSP000098.erdos_81_lower",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0001.lean",
+      "audit_sha256": "e799183231dac803ba1d6191d557cd9c0cf3606e22ae4d3028e3a26f0e3aeb15",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.LowerBound"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.883,
+          "log_sha256": "d46f316804565f61e2c3fa7e81c59be6a241ec264b6cd101ac9e7fe6c7d78c98"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/LowerBound.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 2.128,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0001.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0001-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.116,
+          "log_sha256": "8316e1ed68525a5106ddce54d1851fde1abdef7de8b4a78175274284c668702e"
+        }
+      ]
+    },
+    {
+      "id": "erdos_81_eventual_exact",
+      "declaration": "JSP000098.erdos_81_eventual_exact",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0002.lean",
+      "audit_sha256": "f7b5da5c3f6c7250a691ca80239acec0224e25a80ea6a823e329cc1e6930cc7c",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.Main"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.114,
+          "log_sha256": "2c55a8dd645a447d55d89c52c6dccb62c9f3f0188a61c41f1a03bb7aa62742a0"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/Main.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.819,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0002.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0002-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.383,
+          "log_sha256": "411ae6a7eaa10a24da92eba3b858e91d704d51177142ec0c83f80fc05f1f2dda"
+        }
+      ]
+    },
+    {
+      "id": "bridge_upper",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_upper",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0003.lean",
+      "audit_sha256": "4efff80f0edc234f89b9d99830242b54e189a159a2cf4aa067e79ce0f37dd656",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.AuditBridge"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.875,
+          "log_sha256": "4d7db222adc36e2db893c80a37bede2e8c2000126a132a1902ddd9ece4bbb4ce"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.223,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0003.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0003-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.227,
+          "log_sha256": "7f83215b8e2c7411318eb27e996c1c5528df5f553fa2ce331b7cfdeb9fb0f5ba"
+        }
+      ]
+    },
+    {
+      "id": "bridge_lower",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_lower",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0004.lean",
+      "audit_sha256": "1ac353824e731ff7e492c49908db593670bfb00599e0ecb5a3f42320574cea9d",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.AuditBridge"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.89,
+          "log_sha256": "ea15fd89db888d02f3099d05326768295516b8c97b874066eefc8b96490bddc3"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.27,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0004.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0004-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.273,
+          "log_sha256": "492d36160b303a8a11e87b57010deb88b5525f7f16e25be0f76fe8b5f46ea585"
+        }
+      ]
+    },
+    {
+      "id": "bridge_eventual_exact",
+      "declaration": "JSP000098.AuditBridge.intended_erdos_81_eventual_exact",
+      "audit_file": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0005.lean",
+      "audit_sha256": "c4a02d3123066690e91eface902cbe1bf399e453b55be199ffb0e5699168a5b2",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "build",
+            "+JSP000098.AuditBridge"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 0.894,
+          "log_sha256": "750144bbc73f6c9d66fdf9b08c9b335381293b3f2b125fbd6f9b069038a64551"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof/JSP000098/AuditBridge.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.274,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "$HOME/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/Audit0005.lean"
+          ],
+          "cwd": "/private/tmp/lean-verify-jsp000098-95c2c87/sources/proof",
+          "log": "/private/tmp/lean-verify-jsp000098-95c2c87/audit/run-out/0005-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 1.222,
+          "log_sha256": "ea32d339a7d6077953473ce905fe33eddf544bcd95c6102b8d6006b53371f32a"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+8ace68f (Lean version 4.37.0)\n",
+    "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "95c2c8767bd04938adb3dbd8855e9e76aa8760e6",
+    "git_status": "?? JSP000098/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.37.0",
+    "file_sha256": {
+      "JSP000098/AuditBridge.lean": "9f4c7a918c234c821f21d11d85c2336aeaff8521f420e3a75b658c4df7818add",
+      "JSP000098/LowerBound.lean": "8cfc13fb359acb5e78ee1ea624d04e37411e9ea02bd9e8fc9a7c681a61afe347",
+      "JSP000098/Main.lean": "005ed29e29655350a7640e85423e4acab63f9dbd74d43f9ac56ec4c77c75589d",
+      "lake-manifest.json": "414873597c583d0ac8868c929c97e05c9f0fba9520733445e287c6bdd995764c",
+      "lakefile.lean": null,
+      "lakefile.toml": "c6ae9067ddf34596a3c81338b944fc23ac431df2d9609e69037b61fa76b2562d",
+      "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "b0e3c595f957c87e6ab1c333ce6d4a42acb020733eff8ba4c2081a67ee667bf9",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

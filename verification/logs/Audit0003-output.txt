@@ -1,0 +1,319 @@
+JSP000098.AuditBridge.intended_erdos_81_upper : @Exists.{1} Real fun (C : Real) =>
+  ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+    @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+      @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+        And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+          (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@Nat.cast.{0} Real Real.instNatCast n) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Real (nat_lit 6)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                (@Nat.cast.{0} Real Real.instNatCast n))))
+theorem JSP000098.AuditBridge.intended_erdos_81_upper : @Exists.{1} Real fun (C : Real) =>
+  ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+    @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+      @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+        And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+          (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@Nat.cast.{0} Real Real.instNatCast n) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Real (nat_lit 6)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                (@Nat.cast.{0} Real Real.instNatCast n)))) :=
+@Exists.casesOn.{1} Real
+  (fun (C : Real) =>
+    ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+      @JSP000098.IsChordal.{0} (Fin n) G →
+        @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+          And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+            (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@HPow.hPow.{0, 0, 0} Real Nat Real
+                    (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                    (@Nat.cast.{0} Real Real.instNatCast n)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@Nat.cast.{0} Real Real.instNatCast n)))))
+  (fun
+      (x :
+        @Exists.{1} Real fun (C : Real) =>
+          ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+            @JSP000098.IsChordal.{0} (Fin n) G →
+              @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+                And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                  (@LE.le.{0} Real Real.instLE
+                    (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                      (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                        (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                        (@HPow.hPow.{0, 0, 0} Real Nat Real
+                          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                          (@Nat.cast.{0} Real Real.instNatCast n)
+                          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (@OfNat.ofNat.{0} Real (nat_lit 6)
+                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                        (@Nat.cast.{0} Real Real.instNatCast n))))) =>
+    @Exists.{1} Real fun (C : Real) =>
+      ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+        @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+          @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+            And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+              (@LE.le.{0} Real Real.instLE
+                (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@HPow.hPow.{0, 0, 0} Real Nat Real
+                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                      (@Nat.cast.{0} Real Real.instNatCast n)
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                    (@Nat.cast.{0} Real Real.instNatCast n)))))
+  JSP000098.erdos_81_upper
+  fun (C : Real)
+    (hC :
+      ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+        @JSP000098.IsChordal.{0} (Fin n) G →
+          @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+            And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+              (@LE.le.{0} Real Real.instLE
+                (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@HPow.hPow.{0, 0, 0} Real Nat Real
+                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                      (@Nat.cast.{0} Real Real.instNatCast n)
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                    (@Nat.cast.{0} Real Real.instNatCast n))))) =>
+  @Exists.intro.{1} Real
+    (fun (C : Real) =>
+      ∀ (n : Nat) (G : SimpleGraph.{0} (Fin n)),
+        @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G →
+          @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+            And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+              (@LE.le.{0} Real Real.instLE
+                (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@HPow.hPow.{0, 0, 0} Real Nat Real
+                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                      (@Nat.cast.{0} Real Real.instNatCast n)
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                    (@Nat.cast.{0} Real Real.instNatCast n)))))
+    C fun (n : Nat) (G : SimpleGraph.{0} (Fin n)) (hG : @JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G) =>
+    @Exists.casesOn.{1} (Finset.{0} (Finset.{0} (Fin n)))
+      (fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+        And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+          (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@Nat.cast.{0} Real Real.instNatCast n) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@OfNat.ofNat.{0} Real (nat_lit 6)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                (@Nat.cast.{0} Real Real.instNatCast n)))))
+      (fun
+          (x :
+            @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+              And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                (@LE.le.{0} Real Real.instLE
+                  (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                      (@HPow.hPow.{0, 0, 0} Real Nat Real
+                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                        (@Nat.cast.{0} Real Real.instNatCast n)
+                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (@OfNat.ofNat.{0} Real (nat_lit 6)
+                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                      (@Nat.cast.{0} Real Real.instNatCast n))))) =>
+        @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+          And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+            (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@HPow.hPow.{0, 0, 0} Real Nat Real
+                    (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                    (@Nat.cast.{0} Real Real.instNatCast n)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@Nat.cast.{0} Real Real.instNatCast n)))))
+      (hC n G
+        (@Iff.mp (@JSP000098.AuditBridge.IntendedChordal.{0} (Fin n) G) (@JSP000098.IsChordal.{0} (Fin n) G)
+          (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedChordal_iff.{0} (Fin n) G) hG))
+      fun (P : Finset.{0} (Finset.{0} (Fin n)))
+        (h :
+          And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+            (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@HPow.hPow.{0, 0, 0} Real Nat Real
+                    (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                    (@Nat.cast.{0} Real Real.instNatCast n)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@Nat.cast.{0} Real Real.instNatCast n))))) =>
+      @And.casesOn.{0} (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+        (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (@Nat.cast.{0} Real Real.instNatCast n) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@OfNat.ofNat.{0} Real (nat_lit 6)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+              (@Nat.cast.{0} Real Real.instNatCast n))))
+        (fun
+            (x :
+              And (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+                (@LE.le.{0} Real Real.instLE
+                  (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                      (@HPow.hPow.{0, 0, 0} Real Nat Real
+                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                        (@Nat.cast.{0} Real Real.instNatCast n)
+                        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (@OfNat.ofNat.{0} Real (nat_lit 6)
+                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                      (@Nat.cast.{0} Real Real.instNatCast n))))) =>
+          @Exists.{1} (Finset.{0} (Finset.{0} (Fin n))) fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+            And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+              (@LE.le.{0} Real Real.instLE
+                (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@HPow.hPow.{0, 0, 0} Real Nat Real
+                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                      (@Nat.cast.{0} Real Real.instNatCast n)
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                    (@Nat.cast.{0} Real Real.instNatCast n)))))
+        h
+        fun (hP : @JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+          (hcard :
+            @LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@HPow.hPow.{0, 0, 0} Real Nat Real
+                    (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                    (@Nat.cast.{0} Real Real.instNatCast n)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@Nat.cast.{0} Real Real.instNatCast n)))) =>
+        @Exists.intro.{1} (Finset.{0} (Finset.{0} (Fin n)))
+          (fun (P : Finset.{0} (Finset.{0} (Fin n))) =>
+            And (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+              (@LE.le.{0} Real Real.instLE
+                (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@HPow.hPow.{0, 0, 0} Real Nat Real
+                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                      (@Nat.cast.{0} Real Real.instNatCast n)
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (@OfNat.ofNat.{0} Real (nat_lit 6)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                    (@Nat.cast.{0} Real Real.instNatCast n)))))
+          P
+          (@And.intro (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+            (@LE.le.{0} Real Real.instLE (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{0} (Finset.{0} (Fin n)) P))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                  (@HPow.hPow.{0, 0, 0} Real Nat Real
+                    (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                    (@Nat.cast.{0} Real Real.instNatCast n)
+                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (@OfNat.ofNat.{0} Real (nat_lit 6)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 6) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))
+                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+                  (@Nat.cast.{0} Real Real.instNatCast n))))
+            (@Iff.mpr (@JSP000098.AuditBridge.IntendedCliqueEdgePartition.{0} (Fin n) G P)
+              (@JSP000098.IsCliqueEdgePartition.{0} (Fin n) G P)
+              (@_private.JSP000098.AuditBridge.0.JSP000098.AuditBridge.intendedCliqueEdgePartition_iff.{0} (Fin n) G P)
+              hP)
+            hcard)
+'JSP000098.AuditBridge.intended_erdos_81_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
