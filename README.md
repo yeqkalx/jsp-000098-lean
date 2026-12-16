@@ -74,5 +74,5 @@ lake env lean JSP000098/AxiomCheck.lean
 ## References & Attribution
 
 - **Original problem:** P. Erdős, E. T. Ordman, and Y. Zalcstein, *"Clique partitions of chordal graphs"*, Combinatorics, Probability and Computing 2 (1993), 409–415; P. Erdős (1995); [Erdős Problem #81](https://www.erdosproblems.com/81).
-- **Mathematical proof architecture:** Proposed 2026 solution by Morluto et al. (`N0zoM1z0/erdos-81`, manuscript `manuscript/main.tex`).
+- **Mathematical proof architecture:** Proposed 2026 solution by Morluto and N0zoM1z0 (`N0zoM1z0/erdos-81`, manuscript `manuscript/main.tex`).
 - **Lean 4 formalization:** Clean-room, self-contained unconditional Lean 4 formalization written from scratch in this repository, eliminating all external unproved theorem hypotheses (proving Vizing's theorem, list edge-coloring, strong regularity, Pippenger hypergraph matching, and uniform $\{K_3, K_4\}$ packing transfer unconditionally from Mathlib).
